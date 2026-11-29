@@ -1,35 +1,59 @@
-### Cześć, tu Markucjusz 👋
+# 👋 Cześć! Jestem Markucjusz
 
-Na co dzień łączę praktyczne podejście inżynieryjne i produkcyjne z tworzeniem projektów cyfrowych. Buduję zautomatyzowane aplikacje webowe, rozwijam przeglądarkowe gry RPG, analizuję dane oraz eksperymentuję z elektroniką.
+**Praktyk branży produkcyjnej, który rozwija się w kierunku technologii, automatyzacji i tworzenia własnych projektów cyfrowych.**
 
----
-
-### 🚀 Moje projekty
-
-#### 1. Odkrywam Przyszłość — Radar Naukowy
-W pełni zautomatyzowany agregator odkryć naukowych, technologicznych i kosmicznych działający bez płatnego serwera (CI/CD na GitHub Actions).
-- 🌐 **[Otwórz portal na żywo](https://markucjusz.github.io/Odkrywam-Przyszlosc/)**
-- 📂 **[Kod źródłowy i silnik RSS/APOD](https://github.com/markucjusz/Odkrywam-Przyszlosc)**
-- **Zakres:** automatyczne pobieranie i klasyfikacja publikacji (NASA, ESA, Nature, MIT News, Nauka w Polsce), pamięć tłumaczeń (cache EN → PL), 14-dniowe archiwum, NASA APOD oraz responsywny interfejs.
-
-#### 2. Kroniki Cienia — Turowa Gra Przeglądarkowa RPG
-Gra RPG w klimacie dark fantasy tworzona w czystym **HTML, CSS i JavaScript**, osadzona w mrocznym świecie zapomnianych krain.
-- 🌐 **[Portal gry, opis świata i Karczma (komentarze)](https://markucjusz.github.io/kroniki-cienia-portal/)**
-- ⚔️ **[Zagraj bezpośrednio w przeglądarce](https://markucjusz.github.io/kroniki-cienia/)**
-- 📂 **[Kod źródłowy gry](https://github.com/markucjusz/kroniki-cienia)**
+Łączę doświadczenie z pracy w środowisku produkcyjnym z nauką nowych narzędzi i realizacją projektów. Interesują mnie praktyczne zastosowania technologii, usprawnianie procesów, AI oraz rozwój kompetencji organizacyjnych i przywódczych.
 
 ---
 
-### 🛠️ Technologie i obszary rozwoju
-- **Web i automatyzacja:** HTML5, CSS3, JavaScript (Vanilla JS), Node.js, GitHub Actions, GitHub Pages, REST API / RSS
-- **Analiza danych i optymalizacja procesów:** Microsoft Excel (zaawansowane formuły, funkcje bazodanowe), narzędzia AI w prototypowaniu
-- **Hardware i prototypowanie:** Arduino Uno, druk 3D (FDM)
+## 🚀 Moje projekty
+
+### 🔬 Odkrywam Przyszłość — Radar Naukowy
+Automatyczny portal zbierający wiadomości ze świata nauki, technologii, kosmosu i AI.
+
+- 🌐 [Otwórz portal](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
+- 💻 [Repozytorium](https://github.com/Markucjusz/Odkrywam-Przyszlosc)
+- **W projekcie:** integracja RSS i API, automatyczne aktualizacje, przetwarzanie i kategoryzacja treści, pamięć tłumaczeń oraz GitHub Actions.
+
+### 🏋️ HomeFit Tracker — Trening domowy
+Aplikacja webowa do układania planów treningowych, zarządzania ćwiczeniami i prowadzenia aktywnych sesji.
+
+- 🌐 [Wypróbuj aplikację](https://markucjusz.github.io/HomeFit-Tracker/)
+- 💻 [Repozytorium](https://github.com/Markucjusz/HomeFit-Tracker)
+- **W projekcie:** projektowanie funkcji, interfejs, zapisywanie planów, timer przerw, historia treningów i iteracyjne poprawki.
+
+### ⚔️ Kroniki Cienia — Przeglądarkowe RPG
+Projekt turowej gry RPG w klimacie dark fantasy, rozwijanej w HTML, CSS i JavaScript.
+
+- 🌐 [Portal gry i świat](https://markucjusz.github.io/kroniki-cienia-portal/)
+- 🎮 [Zagraj](https://markucjusz.github.io/kroniki-cienia/)
+- 💻 [Repozytorium](https://github.com/markucjusz/kroniki-cienia)
+- **W projekcie:** mechaniki gry, rozwój świata, interfejs i iteracyjne budowanie prototypu.
 
 ---
 
-### 🇬🇧 About me (EN)
-Industrial & manufacturing practitioner passionate about digital projects, workflow automation, data analysis, and hardware prototyping.
+## 🧰 Technologie i obszary, które rozwijam
 
-- **Odkrywam Przyszłość:** Automated science, space & AI news aggregator powered by Node.js, GitHub Actions, RSS feeds, and NASA APOD (`HTML/CSS/JS`).
-- **Kroniki Cienia:** Turn-based dark fantasy browser RPG built with vanilla HTML, CSS, and JavaScript.
-- **Tech & Tools:** HTML5, CSS3, JavaScript, Node.js, GitHub Actions, Advanced Excel, Arduino Uno, 3D Printing (FDM).
+- **Web:** HTML, CSS, JavaScript
+- **Automatyzacja:** Node.js, GitHub Actions, RSS, API
+- **Narzędzia:** GitHub, GitHub Pages, AI w prototypowaniu
+- **Analiza i usprawnianie:** Excel, analiza danych i procesów
+- **Prototypowanie:** Arduino, druk 3D (FDM)
+
+---
+
+## 🌱 Czego się uczę?
+
+Rozwijam umiejętności tworzenia aplikacji, automatyzacji, analizy danych oraz organizacji projektów. Uczę się poprzez praktykę — od pomysłu, przez prototyp, aż po testowanie i poprawki.
+
+---
+
+## 🇬🇧 About
+
+Manufacturing professional exploring digital technology, automation and practical project development. I learn by building: web apps, automated information tools and browser-based games.
+
+- **Odkrywam Przyszłość:** automated science, technology, space and AI news aggregator.
+- **HomeFit Tracker:** web app for planning and tracking home workouts.
+- **Kroniki Cienia:** turn-based browser RPG project.
+
+My interests include process improvement, technology, AI, data analysis and continuous learning.

@@ -2,57 +2,79 @@
 
 # 👋 Cześć! Jestem Markucjusz
 
-**Praktyk branży produkcyjnej, rozwijający się w kierunku technologii, automatyzacji i tworzenia własnych projektów cyfrowych.**
+**Praktyk branży produkcyjnej, rozwijający własne projekty na styku technologii, automatyzacji i praktycznych zastosowań AI.**
 
-Łączę doświadczenie z pracy w środowisku produkcyjnym z nauką nowych narzędzi i realizacją własnych pomysłów. Uczę się przez praktykę — buduję, testuję, poprawiam i rozwijam projekty krok po kroku.
+Łączę doświadczenie z pracy w środowisku produkcyjnym z eksplorowaniem technologii i tworzeniem cyfrowych projektów. Uczę się przez praktykę: **projektuję, prototypuję, testuję i ulepszam** — krok po kroku.
 
 > **Create • Explore • Build** — od pomysłu do praktycznego projektu.
 
+🌐 **[Project Lab — moje projekty](https://markucjusz.github.io/Project-Hub/)** · Wszystkie projekty i eksperymenty w jednym miejscu.
+
 ---
 
-## 🚀 Projekty
+## 🚀 Wybrane projekty
 
-### 🔬 [Odkrywam Przyszłość — Radar Naukowy](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
-Portal zbierający wiadomości ze świata nauki, technologii, kosmosu i AI.
-- 🌐 [Otwórz portal](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
-- 💻 [Repozytorium](https://github.com/Markucjusz/Odkrywam-Przyszlosc)
-- **Pracuję nad:** automatycznym pobieraniem i aktualizacją treści, integracją RSS/API, klasyfikacją i tłumaczeniem oraz prezentacją informacji.
+### 🧪 [Project Lab — portfolio projektów](https://markucjusz.github.io/Project-Hub/)
+Centralne miejsce prezentujące moje publiczne projekty, eksperymenty, kierunki rozwoju i pomysły.
+- 🌐 [Otwórz Project Lab](https://markucjusz.github.io/Project-Hub/)
+- 💻 [Repozytorium](https://github.com/Markucjusz/Project-Hub)
 
-### 🏋️ [HomeFit Tracker — Trening domowy](https://markucjusz.github.io/HomeFit-Tracker/)
-Aplikacja webowa do układania planów treningowych i prowadzenia sesji.
+### 🏋️ [HomeFit Tracker — trening domowy](https://markucjusz.github.io/HomeFit-Tracker/)
+Aplikacja webowa do tworzenia planów treningowych, organizowania ćwiczeń i prowadzenia sesji.
 - 🌐 [Wypróbuj aplikację](https://markucjusz.github.io/HomeFit-Tracker/)
 - 💻 [Repozytorium](https://github.com/Markucjusz/HomeFit-Tracker)
-- **Pracuję nad:** funkcjami planowania, biblioteką ćwiczeń, aktywnymi treningami, timerem i historią.
 
-### ⚔️ [Kroniki Cienia — Przeglądarkowe RPG](https://markucjusz.github.io/kroniki-cienia/)
-Projekt turowej gry RPG w klimacie dark fantasy.
+### 🏭 [FlowOptima Sim — symulator przepływu produkcji](https://markucjusz.github.io/flow-optima-sim/)
+Eksperyment z symulacją przepływu produkcji, wydajności stanowisk, wąskich gardeł i podejściem Digital Twin Lite.
+- 🌐 [Uruchom symulator](https://markucjusz.github.io/flow-optima-sim/)
+- 💻 [Repozytorium](https://github.com/Markucjusz/flow-optima-sim)
+
+### ⚔️ [Kroniki Cienia — przeglądarkowe RPG](https://markucjusz.github.io/kroniki-cienia/)
+Projekt turowej gry RPG w klimacie dark fantasy, rozwijany jako eksperyment w projektowaniu mechanik i interfejsu.
 - 🎮 [Zagraj](https://markucjusz.github.io/kroniki-cienia/)
 - 🌍 [Portal gry i świata](https://markucjusz.github.io/kroniki-cienia-portal/)
-- 💻 [Repozytorium](https://github.com/markucjusz/kroniki-cienia)
-- **Pracuję nad:** mechanikami gry, interfejsem i budową świata.
+- 💻 [Repozytorium gry](https://github.com/Markucjusz/kroniki-cienia)
+- 🗺️ [Repozytorium portalu](https://github.com/Markucjusz/kroniki-cienia-portal)
+
+### 🔬 [Odkrywam Przyszłość — radar nauki i technologii](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
+Portal poświęcony odkryciom, nauce, technologiom, AI i kosmosowi.
+- 🌐 [Otwórz portal](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
+- 💻 [Repozytorium](https://github.com/Markucjusz/Odkrywam-Przyszlosc)
+
+### 🤖 [Agent Mieszkania Poznań](https://github.com/Markucjusz/agent-mieszkania-poznan)
+Eksperymentalny projekt Python do analizy ofert mieszkaniowych.
 
 ---
 
-## 🧰 Technologie i obszary
+## 🧰 Narzędzia i obszary eksploracji
 
 - **Web:** HTML, CSS, JavaScript
-- **Automatyzacja:** Node.js, GitHub Actions, RSS, API
-- **Narzędzia:** GitHub, GitHub Pages, AI wspierające prototypowanie
-- **Analiza i usprawnianie:** Excel, analiza danych i procesów
-- **Prototypowanie:** Arduino, druk 3D (FDM)
+- **Automatyzacja i integracje:** Python, Node.js, GitHub Actions, RSS, API
+- **Prototypowanie i publikacja:** GitHub, GitHub Pages
+- **AI:** narzędzia AI wspierające prototypowanie, analizę i rozwój
+- **Procesy i dane:** analiza procesów, usprawnianie, symulacje
+- **Maker:** Arduino, druk 3D (FDM)
 
-## 🌱 Rozwijam się
+## 🌱 Czego się uczę i co rozwijam
 
-Tworzenie aplikacji i projektów cyfrowych · Automatyzacja · AI · Analiza i usprawnianie procesów · Organizacja pracy i kompetencje przywódcze
+Tworzenie aplikacji · Automatyzacja · AI i narzędzia cyfrowe · Symulowanie i usprawnianie procesów · Analiza danych · Projektowanie produktów · Organizacja pracy i kompetencje przywódcze.
 
 ---
 
 ## 🇬🇧 About
 
-Manufacturing professional exploring technology, automation and digital project development. I learn by building, experimenting, testing and improving practical ideas.
+Manufacturing professional exploring technology, automation, AI-assisted development and practical digital projects. I learn by building, experimenting, testing and improving ideas step by step.
 
-- **Odkrywam Przyszłość:** science, technology, space and AI news portal.
-- **HomeFit Tracker:** web app for planning and tracking home workouts.
-- **Kroniki Cienia:** a turn-based browser RPG project.
+**Selected projects:**
+- **Project Lab:** a central portfolio of public projects and experiments.
+- **HomeFit Tracker:** a web app for planning and tracking home workouts.
+- **FlowOptima Sim:** a production-flow and bottleneck simulation experiment.
+- **Kroniki Cienia:** a turn-based browser RPG.
+- **Odkrywam Przyszłość:** a science, technology, space and AI portal.
+- **Agent Mieszkania Poznań:** an experimental Python housing-listing analysis project.
 
-My interests include technology, AI, process improvement, data analysis and continuous learning.
+My interests include AI, technology, process improvement, data analysis, digital product development and continuous learning.
+
+---
+
+📌 *Projects are experiments in learning and building. Their features and maturity vary; links lead to public repositories and demos where available.*

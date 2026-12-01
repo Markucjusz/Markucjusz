@@ -69,7 +69,6 @@ Manufacturing professional exploring technology, automation, AI-assisted develop
 - **FlowOptima Sim:** a production-flow and bottleneck simulation experiment.
 - **Kroniki Cienia:** a turn-based browser RPG.
 - **Odkrywam Przyszłość:** a science, technology, space and AI portal.
-- **Agent Mieszkania Poznań:** an experimental Python housing-listing analysis project.
 
 My interests include AI, technology, process improvement, data analysis, digital product development and continuous learning.
 

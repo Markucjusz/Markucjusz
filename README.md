@@ -41,8 +41,6 @@ Portal poświęcony odkryciom, nauce, technologiom, AI i kosmosowi.
 - 🌐 [Otwórz portal](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
 - 💻 [Repozytorium](https://github.com/Markucjusz/Odkrywam-Przyszlosc)
 
-### 🤖 [Agent Mieszkania Poznań](https://github.com/Markucjusz/agent-mieszkania-poznan)
-Eksperymentalny projekt Python do analizy ofert mieszkaniowych.
 
 ---
 

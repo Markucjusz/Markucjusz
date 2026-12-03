@@ -44,6 +44,20 @@ Portal poświęcony odkryciom, nauce, technologiom, AI i kosmosowi.
 
 ---
 
+## 🔄 Ostatnie prace i kolejne etapy
+
+Aktualizuję projekty iteracyjnie: najpierw stabilność i testy, następnie rozwój funkcji. Poniżej skrót najnowszych, publicznie udokumentowanych prac.
+
+| Projekt | Ostatnia praca | Następny etap |
+|---|---|---|
+| **HomeFit Tracker** | Poprawa timera przerwy przy zamykaniu treningu | Testy regresji planu, treningu i historii |
+| **FlowOptima Sim** | Model dostępności MTBF/MTTR i wydajności stanowisk | Porównanie wyników z pomiarami produkcyjnymi |
+| **Odkrywam Przyszłość** | Lepsze filtrowanie i deduplikacja publikacji | Weryfikacja kolejnego automatycznego odświeżenia |
+| **Kroniki Cienia** | Poprawa odzyskiwania zapisu po porażce | Ręczne testy zapisu, walki i odzyskiwania |
+| **Kroniki Cienia Portal** | Porządek w sekcji opinii i metadanych udostępniania | Poprawna grafika podglądu i test wdrożenia |
+
+**Pełny dziennik zmian, aktualny fokus i roadmapy:** [Project Lab](https://markucjusz.github.io/Project-Hub/).
+
 ## 🧰 Narzędzia i obszary eksploracji
 
 - **Web:** HTML, CSS, JavaScript

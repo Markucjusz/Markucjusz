@@ -8,16 +8,21 @@
 
 > **Create • Explore • Build** — od pomysłu do praktycznego projektu.
 
-🌐 **[Project Lab — moje projekty](https://markucjusz.github.io/Project-Hub/)** · Wszystkie projekty i eksperymenty w jednym miejscu.
+🌐 **[Project Lab — moje projekty](https://markucjusz.github.io/Project-Hub/)** · Wszystkie publiczne projekty i eksperymenty w jednym miejscu.
 
 ---
 
 ## 🚀 Wybrane projekty
 
 ### 🧪 [Project Lab — portfolio projektów](https://markucjusz.github.io/Project-Hub/)
-Centralne miejsce prezentujące moje publiczne projekty, eksperymenty, kierunki rozwoju i pomysły.
+Centralne miejsce prezentujące moje publiczne projekty, aplikacje, eksperymenty, kierunki rozwoju i pomysły.
 - 🌐 [Otwórz Project Lab](https://markucjusz.github.io/Project-Hub/)
 - 💻 [Repozytorium](https://github.com/Markucjusz/Project-Hub)
+
+### 🔧 [Elektronika Lab — akademia elektroniki i Arduino](https://markucjusz.github.io/elektronika-arduino/)
+Praktyczna platforma do poznawania elektroniki: encyklopedia komponentów, materiały edukacyjne, kalkulatory, dekoder rezystorów oraz projekty i eksperymenty.
+- 🌐 [Otwórz Elektronika Lab](https://markucjusz.github.io/elektronika-arduino/)
+- 💻 [Repozytorium](https://github.com/Markucjusz/elektronika-arduino)
 
 ### 🏋️ [HomeFit Tracker — trening domowy](https://markucjusz.github.io/HomeFit-Tracker/)
 Aplikacja webowa do tworzenia planów treningowych, organizowania ćwiczeń i prowadzenia sesji.
@@ -28,6 +33,10 @@ Aplikacja webowa do tworzenia planów treningowych, organizowania ćwiczeń i pr
 Eksperyment z symulacją przepływu produkcji, wydajności stanowisk, wąskich gardeł i podejściem Digital Twin Lite.
 - 🌐 [Uruchom symulator](https://markucjusz.github.io/flow-optima-sim/)
 - 💻 [Repozytorium](https://github.com/Markucjusz/flow-optima-sim)
+
+### 📡 [LoRa Mesh Monitor — monitoring sieci LoRa](https://github.com/Markucjusz/LoRa-Mesh-Monitor)
+Projekt rozwijany wokół rejestrowania zasięgu i połączeń w sieciach LoRa Mesh. Pierwszym kierunkiem integracji jest MeshCore; projekt uwzględnia również możliwość obsługi Meshtastic.
+- 💻 [Repozytorium](https://github.com/Markucjusz/LoRa-Mesh-Monitor)
 
 ### ⚔️ [Kroniki Cienia — przeglądarkowe RPG](https://markucjusz.github.io/kroniki-cienia/)
 Projekt turowej gry RPG w klimacie dark fantasy, rozwijany jako eksperyment w projektowaniu mechanik i interfejsu.
@@ -41,22 +50,13 @@ Portal poświęcony odkryciom, nauce, technologiom, AI i kosmosowi.
 - 🌐 [Otwórz portal](https://markucjusz.github.io/Odkrywam-Przyszlosc/)
 - 💻 [Repozytorium](https://github.com/Markucjusz/Odkrywam-Przyszlosc)
 
-
 ---
 
-## 🔄 Ostatnie prace i kolejne etapy
+## 🔄 Jak rozwijam projekty
 
-Aktualizuję projekty iteracyjnie: najpierw stabilność i testy, następnie rozwój funkcji. Poniżej skrót najnowszych, publicznie udokumentowanych prac.
+Pracuję iteracyjnie: najpierw stabilność i testy, następnie rozwój funkcji. Projekty mają różny poziom dojrzałości — od działających aplikacji i demonstratorów po eksperymenty sprzętowe i koncepcje w trakcie rozwoju.
 
-| Projekt | Ostatnia praca | Następny etap |
-|---|---|---|
-| **HomeFit Tracker** | Poprawa timera przerwy przy zamykaniu treningu | Testy regresji planu, treningu i historii |
-| **FlowOptima Sim** | Model dostępności MTBF/MTTR i wydajności stanowisk | Porównanie wyników z pomiarami produkcyjnymi |
-| **Odkrywam Przyszłość** | Lepsze filtrowanie i deduplikacja publikacji | Weryfikacja kolejnego automatycznego odświeżenia |
-| **Kroniki Cienia** | Poprawa odzyskiwania zapisu po porażce | Ręczne testy zapisu, walki i odzyskiwania |
-| **Kroniki Cienia Portal** | Porządek w sekcji opinii i metadanych udostępniania | Poprawna grafika podglądu i test wdrożenia |
-
-**Pełny dziennik zmian, aktualny fokus i roadmapy:** [Project Lab](https://markucjusz.github.io/Project-Hub/).
+**Aktualny fokus, roadmapy i dziennik zmian:** [Project Lab](https://markucjusz.github.io/Project-Hub/).
 
 ## 🧰 Narzędzia i obszary eksploracji
 
@@ -65,11 +65,11 @@ Aktualizuję projekty iteracyjnie: najpierw stabilność i testy, następnie roz
 - **Prototypowanie i publikacja:** GitHub, GitHub Pages
 - **AI:** narzędzia AI wspierające prototypowanie, analizę i rozwój
 - **Procesy i dane:** analiza procesów, usprawnianie, symulacje
-- **Maker:** Arduino, druk 3D (FDM)
+- **Maker:** Arduino, elektronika, LoRa, druk 3D (FDM)
 
 ## 🌱 Czego się uczę i co rozwijam
 
-Tworzenie aplikacji · Automatyzacja · AI i narzędzia cyfrowe · Symulowanie i usprawnianie procesów · Analiza danych · Projektowanie produktów · Organizacja pracy i kompetencje przywódcze.
+Tworzenie aplikacji · Automatyzacja · AI i narzędzia cyfrowe · Elektronika i systemy komunikacji · Symulowanie i usprawnianie procesów · Analiza danych · Projektowanie produktów · Organizacja pracy i kompetencje przywódcze.
 
 ---
 
@@ -79,12 +79,14 @@ Manufacturing professional exploring technology, automation, AI-assisted develop
 
 **Selected projects:**
 - **Project Lab:** a central portfolio of public projects and experiments.
+- **Elektronika Lab:** a practical electronics and Arduino learning platform.
 - **HomeFit Tracker:** a web app for planning and tracking home workouts.
 - **FlowOptima Sim:** a production-flow and bottleneck simulation experiment.
+- **LoRa Mesh Monitor:** an evolving project for monitoring LoRa Mesh range and connections, with MeshCore as the first integration focus.
 - **Kroniki Cienia:** a turn-based browser RPG.
 - **Odkrywam Przyszłość:** a science, technology, space and AI portal.
 
-My interests include AI, technology, process improvement, data analysis, digital product development and continuous learning.
+My interests include AI, technology, process improvement, electronics, data analysis, digital product development and continuous learning.
 
 ---
 
